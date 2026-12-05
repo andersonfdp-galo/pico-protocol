@@ -1,6 +1,6 @@
 # The PICO Protocol
 
-Ratified 2026-12-04. It combines the release-integrity core (card v1.4.2, October 2026) with the PICO-KM annexes ([doctrine](doctrine/PICO-KM-001.md) and [bootstrap manual](manual/PICO-KM-002.md)).
+It combines the release-integrity core (card v1.4.2, October 2026) with the PICO-KM annexes ([doctrine](doctrine/PICO-KM-001.md) and [bootstrap manual](manual/PICO-KM-002.md)). The Portuguese sources (PICO-KM-001 v1.1, PICO-KM-002 v0.3 and the team playbook) were **ratified by the owner on 2026-12-04**. This English adaptation was prepared on 2026-12-05 and is **not itself covered by that ratification**: its specific approval is recorded in the [CHANGELOG](CHANGELOG.md) by date and commit.
 
 **Precedence:**
 1. owner's rule;
@@ -35,12 +35,28 @@ PICO was born to prevent regressions. It must never prevent progress.
 | Dimension | Purpose |
 |---|---|
 | Operational | Turn decisions into work actually delivered |
-| Epistemic | Separate facts, hypotheses, interpretations and conclusions (evidence grades F1–F5) |
+| Epistemic | Separate documents, third-party information, inferences, interpretations and gaps ([evidence scale F1–F5](#2-a-evidence-scale-f1f5)) |
 | Critical | Let any member question anyone's work, with grounds |
 | Educational | Turn explicit knowledge into individual and collective competence |
 | Cooperative | Offset each member's limits with the others' strengths |
 | Institutional | Make knowledge survive the change of people, agents and tools |
 | Evolutionary | Carry lessons into the method of the next missions |
+
+## 2-A. Evidence scale (F1–F5)
+
+Every finding carries a grade:
+
+| Grade | Meaning |
+|---|---|
+| **F1** | Document: a primary document supports it |
+| **F2** | Public source or third-party information |
+| **F3** | Inference drawn from F1/F2 |
+| **F4** | Legal hypothesis or interpretation |
+| **F5** | Gap: information needed and not available |
+
+- **F1 means a document exists, not that its content is true.** A document can be wrong, forged or outdated.
+- **Never promote F3 to F1 by repetition.** An inference repeated across reports is still an inference.
+- The scale grades the **support** of a finding, not its importance.
 
 ## 3. Workflow
 
@@ -98,7 +114,8 @@ Releasing means sending outside the team (counterparty, board, public, productio
   2. **After release: evaluation.** The owner approves or audits the published result from a commercial, editorial or strategic angle. This evaluation never replaces the technical postflight read-back, which agents perform.
 - Authorization never compensates for a technical failure; the owner is never asked to "accept the risk".
 - **Human sovereignty without micromanagement:** the owner authorizes releases and irreversible acts once per package or scope, and is never asked to approve routine work.
-- Before releasing, answer the [8 questions](checklists/pre-release-8-questions.md).
+- **Preflight:** answer questions 1–7 of the [checklist](checklists/pre-release-8-questions.md) before releasing, and record **how** the read-back will be done.
+- **Postflight:** after releasing, perform the read-back (question 8) and record its **actual** result. A failed read-back triggers containment or correction; it is never answered in advance or retroactively.
 
 ## 7. PICO states (mandatory footer of every operational message)
 
@@ -121,9 +138,9 @@ Never use "verified" to suggest a review that did not happen. Sign only work act
 | Element | Status |
 |---|---|
 | Roles, cross-review, PICO states, 8 questions, reversibility levels | **In use** since Oct 2026 |
-| Doctrine KM-001 and manual KM-002 (permission layers, four control classes, readiness test, progressive delivery) | **In use** since Dec 2026, ratified 2026-12-04 |
+| Doctrine KM-001 and manual KM-002 (permission layers, four control classes, readiness test, progressive delivery) | **In use** since Dec 2026 (Portuguese sources ratified 2026-12-04) |
 | Readiness test as scripts | **Exists** per project (project-specific, not published) |
 | Single publish script with preflight, hash-bound authorization and postflight; negative tests (wrong destination, divergent artifact, missing backup, failing test, no authorization) | **Planned**, not implemented |
-| Public reference implementation | **Planned** in [GAMBIARRA](https://github.com/andersonfdp-galo/gambiarra) |
+| Public reference implementation | **Planned** in GAMBIARRA (in design; no public repository yet) |
 
 PICO today is a **method practiced by people and agents**, backed by per-project scripts. It is not yet a packaged tool.

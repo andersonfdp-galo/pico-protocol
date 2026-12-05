@@ -1,8 +1,8 @@
 # PICO-KM-001: Operational doctrine and acquired knowledge
 
-**Version:** 1.1 · **Ratified:** 2026-12-04 · **Author:** CaciqueIA (v1.0 text and v1.1 addendum), with the owner's statements quoted · **Consolidated by:** GARRA
+**Version:** 1.1 · **Source ratified:** 2026-12-04 (Portuguese) · **This adaptation:** prepared 2026-12-05, approval pending · **Author:** CaciqueIA (v1.0 text and v1.1 addendum), with the owner's statements quoted · **Consolidated by:** GARRA
 **Origin:** a confidential professional engagement (Nov–Dec 2026), generalized for every project without carrying over any confidential data.
-**English translation** of the ratified Portuguese original.
+**English adaptation** of the ratified Portuguese original: faithful in substance, with the evidence qualifications preserved. Client-identifying details were removed.
 
 ## 1. Mother rule
 
@@ -43,16 +43,16 @@ Readiness (e.g. 12/12 checks) proves capability, **not** productivity.
 | ID | What happened | Reusable lesson |
 |---|---|---|
 | L01 | Internet access blocked at mission start; later, even a public version check required manual approval | Verify effective permissions; do not create blanket blocks on public research |
-| L02 | Writing to the external drive was blocked; the internal SSD dropped below 2 GB free | Production area and free space are part of readiness |
-| L03 | A cache cleanup brought down the control environment; the failure paralyzed tools **and diagnosis** | Test recovery and continuity; avoid cascading failures |
-| L04 | Old launchers aborted on hash or continuity mismatches and loaded ~15 files per session | Minimal, current, on-demand context; handle divergences by impact |
-| L05 | 12/12 readiness tests passed, yet the write tool still blocked the external drive in an older session | Tests must distinguish environment, session and tool; partial success does not prove universal readiness |
+| L02 | Writing to the external drive was blocked; the internal SSD dropped below 2 GB free, according to the owner | Production area and free space are part of readiness |
+| L03 | A cache cleanup brought down the control environment; the failure paralyzed tools **and diagnosis**, according to the owner | Test recovery and continuity; avoid cascading failures |
+| L04 | Old launchers aborted on hash or continuity mismatches and loaded ~15 files per session, according to the executing agent's diagnosis | Minimal, current, on-demand context; handle divergences by impact |
+| L05 | The executing agent recorded 12/12 readiness tests passed, yet the write tool still blocked the external drive in an older session | Tests must distinguish environment, session and tool; partial success does not prove universal readiness |
 | L06 | A hook asked permission to edit the live continuity state file | Factual state updates are not security-policy changes |
 | L07 | An agent hit its 5-hour usage window just as the independent audit began | Protect the execution budget: checkpoint, deliver incrementally, never spend quota on redundant upkeep |
 | L08 | Global instructions from another project conflicted with the mission's | Settle project scope and the effective precedence of instructions |
-| L09 | An agent passed 12/12 readiness and produced intermediate analyses for hours, but when the owner asked, the delivery folder held only a `.gitkeep`; a preliminary report appeared only after the request | Deliver verifiable partials from the first result; every mission defines its first delivery and cadence (self-criticism by CaciqueIA, the mission's author) |
+| L09 | An agent passed 12/12 readiness and produced intermediate analyses for hours, but when the owner asked, the delivery folder held only a `.gitkeep`; a preliminary report appeared only after the request (file timestamps checked by GARRA) | Deliver verifiable partials from the first result; every mission defines its first delivery and cadence (self-criticism by CaciqueIA, the mission's author) |
 
-The quantitative link between controls and quota consumption was not measured. No claim is made that all consumption was waste, and no token figure is given without telemetry.
+The quantitative link between controls and quota consumption was not measured. No claim is made that all consumption was waste, and no token figure is given without telemetry. Test reports are attributed to the executing agent, not certified by this doctrine.
 
 ## 5. Applying it to any mission
 

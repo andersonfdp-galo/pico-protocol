@@ -4,7 +4,9 @@
 
 > **SEGURANÇA NÃO PODE PROVOCAR INAÇÃO. AUTONOMIA NÃO PODE RESULTAR EM INUTILIDADE.**
 
-O PICO nasceu em outubro de 2026, depois de publicações feitas com IA apagarem trabalho aprovado. Em dezembro de 2026 incorporou uma lição mais dura, vinda de um trabalho profissional confidencial: os próprios guardrails dos agentes tinham se tornado a maior fonte de falha. Versão homologada pelo titular em 04/12/2026.
+O PICO nasceu em outubro de 2026, depois de publicações feitas com IA apagarem trabalho aprovado. Em dezembro de 2026 incorporou uma lição mais dura, vinda de um trabalho profissional confidencial: os próprios guardrails dos agentes tinham se tornado a maior fonte de falha. As fontes em português (PICO-KM-001 v1.1, PICO-KM-002 v0.3 e o playbook da equipe) foram **homologadas pelo titular em 04/12/2026**. Esta adaptação pública foi preparada em 05/12/2026 e **tem aprovação própria pendente**, registrada no CHANGELOG por data e commit.
+
+**Estado:** em uso na atividade profissional do titular (pesquisa jurídica e due diligence). Os projetos web e o app bíblico estão **suspensos** por falta de tempo e recursos.
 
 ## Cinco modos de falha
 **Inação**, **inoperância**, **ineficiência**, **inutilidade** e **descontinuidade**. Prontidão prova capacidade, não produtividade. A unidade de produtividade de uma IA é o **resultado útil, verificável, recuperável e entregue**.
@@ -34,6 +36,6 @@ Os papéis são atribuídos **por missão**, não por identidade: executor, dois
 - `manual/PICO-KM-002.md`: o manual de bootstraps, o *como* (GARRA, v0.3).
 - `checklists/`, `templates/`, `case-studies/`.
 
-Os documentos completos estão em inglês. Os originais em português foram homologados em 04/12/2026.
+Os documentos completos estão em inglês e são uma **adaptação** dos originais homologados, não uma tradução integral (o mapa de condensação está no fim do manual).
 
 Copyright © 2026 Anderson (@andersonfdp-galo), com contribuições de GARRA, CaciqueIA e Codex. Licença: CC BY 4.0 (ver `LICENSE` e `NOTICE`).

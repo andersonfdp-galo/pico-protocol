@@ -2,7 +2,7 @@
 
 **A field-tested harness for teams of humans and AI agents that ship real work: cross-review without bureaucracy, autonomy without uselessness, and lessons that are never paid for twice.**
 
-PICO (*Protocolo de Integridade e Continuidade Operacional*) started in October 2026 as a release-integrity protocol after AI-assisted deploys destroyed approved work. In December 2026 it absorbed a harder lesson from a confidential professional engagement: the agents' own guardrails had become the biggest source of failure. The result is the version published here, ratified by the project owner on 2026-12-04.
+PICO (*Protocolo de Integridade e Continuidade Operacional*) started in October 2026 as a release-integrity protocol after AI-assisted deploys destroyed approved work. In December 2026 it absorbed a harder lesson from a confidential professional engagement: the agents' own guardrails had become the biggest source of failure. The Portuguese sources (PICO-KM-001 v1.1, PICO-KM-002 v0.3 and the team playbook) were **ratified by the owner on 2026-12-04**. This English adaptation was prepared on 2026-12-05 and is **not itself covered by that ratification**: its specific approval is recorded in the [CHANGELOG](CHANGELOG.md) by date and commit.
 
 > **SECURITY MUST NOT CAUSE INACTION. AUTONOMY MUST NOT RESULT IN USELESSNESS.**
 
@@ -52,7 +52,7 @@ Readiness ("12/12 checks passed") proves capability, not productivity. **The uni
 | **Independent reviewers (2)** | check the work against sources and acceptance criteria, in parallel |
 | **Strategic reviewer** | challenges goals, assumptions and plans |
 | **Domain validator** (e.g. accountant) | validates numbers; does not replace independent review |
-| **Owner** | decides and authorizes; never asked to verify |
+| **Owner** | decides and authorizes; is not asked for routine technical verification, but may evaluate, audit and deliberate at any time |
 
 **Who sits where changes from mission to mission.** The only invariant: **executor ≠ reviewer**. The team that built PICO:
 
@@ -81,11 +81,11 @@ Two independent reviewers are required for **external release**. Internal work n
 
 ## Knowledge management: the SECI cycle
 
-PICO applies Nonaka and Takeuchi's knowledge-creation model (*The Knowledge-Creating Company*, 1995): lived experience (**socialization**) becomes one-line lessons and errata (**externalization**), then manuals and checklists (**combination**), then habit in every person and agent (**internalization**), whose criticism starts the next cycle. **A costly or recurring lesson becomes a regression test**, so it is paid for only once, across all projects.
+PICO applies Nonaka and Takeuchi's knowledge-creation model (*The Knowledge-Creating Company*, 1995): lived experience (**socialization**) becomes one-line lessons and errata (**externalization**), then manuals and checklists (**combination**), then habit in every person and agent (**internalization**), whose criticism starts the next cycle. A costly or recurring lesson becomes a regression test **when the benefit is demonstrable**, so it is paid for only once; cheap lessons stay as one-line records.
 
 ## Status
 
-A **method in daily use** by one human and three AI agents across several projects: web portals, a Bible-study app, and legal and financial due diligence. Ratified 2026-12-04. What exists and what is still planned is listed in [PROTOCOL.md §9](PROTOCOL.md#9-implementation-status-what-exists-vs-what-is-planned). A public reference implementation is planned inside GAMBIARRA, a multi-model personal assistant to be built in the open.
+A **method in use** in the owner's professional work, mainly legal research and due diligence, with three AI agents. It was earlier applied to web portals and a Bible-study app; those projects are **currently paused** for lack of time and resources. Sources ratified 2026-12-04; this English adaptation is pending its own approval (see above). What exists and what is still planned is listed in [PROTOCOL.md §9](PROTOCOL.md#9-implementation-status-what-exists-vs-what-is-planned). A public reference implementation is planned inside GAMBIARRA, a multi-model personal assistant (in design, not yet public).
 
 ## License
 

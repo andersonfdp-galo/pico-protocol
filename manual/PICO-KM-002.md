@@ -1,7 +1,7 @@
 # PICO-KM-002: Bootstrap manual
 
-**Version:** 0.3 · **Ratified:** 2026-12-04 · **Author:** GARRA · **Reviewers:** CaciqueIA (documentary review, corrections REV-KM-01 to 06 incorporated)
-**English condensation** of the ratified Portuguese original. The doctrine ([PICO-KM-001](../doctrine/PICO-KM-001.md)) says **why**; this manual says **how**.
+**Version:** 0.3 · **Source ratified:** 2026-12-04 (Portuguese) · **This adaptation:** prepared 2026-12-05, approval pending · **Author:** GARRA · **Reviewers:** CaciqueIA (documentary review, corrections REV-KM-01 to 06 incorporated)
+**English condensation** of the ratified Portuguese original; see the [condensation map](#condensation-map) at the end. The doctrine ([PICO-KM-001](../doctrine/PICO-KM-001.md)) says **why**; this manual says **how**.
 
 ## 0. What a bootstrap is for
 
@@ -117,7 +117,16 @@ incident → one-line lesson → rule or test → bootstrap vN+1 → readiness w
 3. **Turn it into a check** when the benefit is demonstrable, meaning the error was costly or is likely to recur. A costly lesson that never becomes a test gets forgotten by the next agent.
 4. **Propagate without a big bang:** other projects pick up the change at their next opening.
 
-Versioning: the master file changes version when a rule or permission changes. The old version moves to `_SUPERSEDED/` and is never left active beside the new one.
+### 5.3 Versions, recovery and retirement
+
+- The master file changes version (`v1` → `v2`) when a rule or permission changes. Text fixes do not change the version.
+- **Before installing any new configuration, back up the current one** (e.g. into `_BACKUP/<date>/`). This is mandatory, because it is the recovery path.
+- Exactly **one version is active**, named in the live state file. The previous one moves to `_SUPERSEDED/` with its date and is never left active beside the new one.
+- **Recovery:** to roll back, restore the configuration from `_BACKUP/`, record the change in the live state, and re-run the readiness test in a real session. A backup counts only once a restore has been tested.
+- **Retiring** a bootstrap when the project ends:
+  - write the final state;
+  - promote general lessons to this manual;
+  - remove the desktop shortcut.
 
 ## 6. Resource economy: tokens, quota, time, attention
 
@@ -181,3 +190,15 @@ The kit is shared; each project's content stays isolated.
 - **Owner:** the human owner. **Maintainer:** GARRA. **Reviewers:** CaciqueIA and Codex.
 - **Revision:** at the end of each project or when a new general lesson appears; never by calendar.
 - **This manual installs nothing and changes no configuration.**
+
+## Condensation map
+
+| Original section | In this adaptation |
+|---|---|
+| §0–§4, §6, §6-A, §9 | Full in substance; examples shortened |
+| §5.1 (update table: who updates what, with or without confirmation) | Summarized in §5 and in the [live-state template](../templates/live-state.md) |
+| §5.3 (versions, backup, retirement) | **Full** (restored after review) |
+| §7 (technical pitfalls) | Full; references to the origin incident removed |
+| §8 (other projects) | Summarized; project names removed |
+| Annex A (aggregated evidence of the origin case) | Moved to [doctrine §4](../doctrine/PICO-KM-001.md#4-historical-evidence-anonymized) and [case study 3](../case-studies/03-guardrails-caused-inaction.md), anonymized |
+| Annex B (kit) | Moved to [`templates/`](../templates/) |

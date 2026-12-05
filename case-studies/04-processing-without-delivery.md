@@ -3,10 +3,10 @@
 **Context:** the same engagement as case 3, on 2026-12-04.
 
 ## What happened
-An agent passed a 12/12 readiness test and produced intermediate analyses for hours, timestamped from the first minutes onward. It then hit its usage limit. When the owner asked for the report, the delivery folder held only a `.gitkeep`. A preliminary report appeared only after the request, and the agent was taken off the mission.
+An agent passed a 12/12 readiness test and produced intermediate analyses for hours, timestamped from the first minutes onward. It then hit its usage limit. When the owner asked for the report, the delivery folder held only a `.gitkeep`. A preliminary report appeared only after the request (file timestamps checked by another agent), and the agent was taken off the mission.
 
 ## Why it matters
-Nothing was wrong with the analyses; the team still reused them, and they surfaced real discrepancies. But for hours **nobody could review anything**. Readiness proved capability, not productivity.
+The intermediate analyses were useful: the team later reused them, and they surfaced discrepancies that went into the review, still subject to validation. The failure was not their content but that, for hours, **nobody could review anything**. Readiness proved capability, not productivity.
 
 ## What PICO learned
 - The second half of the mother rule: *autonomy must not result in uselessness.*
