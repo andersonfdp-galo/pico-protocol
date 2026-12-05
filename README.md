@@ -1,59 +1,93 @@
 # PICO: Operational Integrity and Continuity Protocol
 
-**A field-tested protocol for shipping production work with multiple AI agents without losing what was already approved.**
+**A field-tested harness for teams of humans and AI agents that ship real work: cross-review without bureaucracy, autonomy without uselessness, and lessons that are never paid for twice.**
 
-PICO (*Protocolo de Integridade e Continuidade Operacional*) came out of two real incidents in which AI-assisted deployments destroyed or regressed approved work. It defines who may build, who may verify, who may authorize, and what evidence is required before anything reaches production.
+PICO (*Protocolo de Integridade e Continuidade Operacional*) started in October 2026 as a release-integrity protocol after AI-assisted deploys destroyed approved work. In December 2026 it absorbed a harder lesson from a confidential professional engagement: the agents' own guardrails had become the biggest source of failure. The result is the version published here, ratified by the project owner on 2026-12-04.
 
-It is used day to day in a multi-agent setup where Claude Code, Codex and ChatGPT work on the same projects under one human decision-maker.
+> **SECURITY MUST NOT CAUSE INACTION. AUTONOMY MUST NOT RESULT IN USELESSNESS.**
 
-> **"I don't want regression when we are working to progress."** (the project owner)
->
-> **"The wearer is not the inspector of the armor."** Builders and verifiers make sure it is sound before letting it pass.
+## More than a protocol: a harness
 
-## Why this exists
+PICO is not a tool. It is the set of roles, habits and records that keeps people and agents pulling in the same direction:
 
-AI coding agents are fast, confident and, so far, unreliable narrators of their own work. In our projects we saw:
+- clear roles: who executes, who reviews, who decides;
+- continuity that survives a change of session, agent, vendor or person;
+- cross-review;
+- knowledge that accumulates instead of evaporating.
 
-- A deploy that **wiped out finished work**. Recovery took about a month. ([case study](case-studies/01-deploy-wiped-approved-work.md))
-- A deploy that **regressed two approved pages and published a file outside the approved package**. ([case study](case-studies/02-regression-and-unapproved-file.md))
-- A file-writing tool that **answered "saved" while the file stayed unchanged**, twice. Only an independent read-back caught it.
+**Goal:** not to find out who is smartest, but to make the team smarter than any of its members. *We don't need everyone to know everything. We need what each one learns to become everyone's knowledge.*
 
-The common root cause: **a tool's or agent's declaration was treated as evidence.** PICO replaces declarations with independent verification.
+## The five failure modes PICO prevents
 
-## Core rules
-
-1. **Blocked by default.** Missing evidence means NO-GO.
-2. **Nobody self-certifies.** Whoever executes is reviewed by someone else.
-3. **The human decides; the human does not verify.** Agents and mechanisms check hashes, diffs and read-backs. The owner approves a specific, already-verified artifact.
-4. **Authorization never compensates for a technical failure.** A failed gate or a disagreement between reviewers means NO-GO. Nobody asks the owner to "accept the risk".
-5. **Rigor scales with reversibility, not with change size.** ([levels R1–R3](PROTOCOL.md#3-reversibility-levels))
-6. **Read back from the real destination.** Check that what was approved is live **and** that what was removed no longer responds.
-
-## Roles (cross-verification)
-
-| Executes | Reviews |
+| Mode | What it looks like |
 |---|---|
-| Codex | Claude Code (GARRA) + ChatGPT (CaciqueIA) |
-| Claude Code (GARRA) | Codex + ChatGPT (CaciqueIA) |
-| ChatGPT (CaciqueIA) plans, does not execute | Claude Code + Codex review the plan |
-| Human owner (Cacique) | Decides and authorizes; never asked to verify |
+| **Inaction** | Not doing what is authorized and doable |
+| **Inoperability** | Having the tools and being unable to use them |
+| **Inefficiency** | Spending more than the result is worth |
+| **Uselessness** | Working without delivering anything usable |
+| **Discontinuity** | Producing knowledge that gets lost |
 
-The names are those of our reference setup. The pattern is model-agnostic: any agent, Grok included, can take any seat as long as **executor ≠ reviewer**.
+Readiness ("12/12 checks passed") proves capability, not productivity. **The unit of AI productivity is a useful, verifiable, recoverable, delivered result**, not tokens, commands or processing time.
 
-## Contents
+## Core principles
 
-- [`PROTOCOL.md`](PROTOCOL.md): the full protocol
-- [`checklists/pre-publish-8-questions.md`](checklists/pre-publish-8-questions.md): the 8 questions to answer before any publish, panel change or data operation
-- [`templates/release-opinion.md`](templates/release-opinion.md): the Release Opinion the owner receives (GO / NO-GO in plain language)
-- [`templates/release-manifest.md`](templates/release-manifest.md): binds the authorization to an exact commit and hash
-- [`templates/agent-signature.md`](templates/agent-signature.md): the `PICO:` status line every agent message ends with
-- [`case-studies/`](case-studies/): the incidents that shaped the protocol
-- [`README.pt-BR.md`](README.pt-BR.md): Portuguese version
+1. **Do not regress.** Nothing already approved may be lost as a side effect of another change.
+2. **Do not release what was not approved.** Only the reviewed package goes out.
+3. **Verify the effect at the destination.** Read back what arrived, and confirm that what was removed no longer circulates.
+4. **Whoever executes does not review their own work.** The author's tests are technical checks, not independent review.
+5. **The owner decides; the owner does not inspect.** Hashes, math and code are checked by agents and mechanisms.
+6. **Deliver progressively.** The first verifiable result is shared in the same session. No session ends without something a teammate can check.
+7. **A local NO-GO does not stop everything.** A rejected block goes back for fixing; the other fronts keep moving.
+8. **Nobody is left behind.** When a member (human or agent) falls behind or errs, the team reuses what they produced, fixes what is needed, and moves on together. Criticize the work, never the worker.
+9. **Contributions count by their grounds, not their author.** Pointing out an error is a contribution, and so is admitting and fixing your own.
+10. **Cooperating is not agreeing.** Reasoned dissent is recorded, not smoothed over.
+
+> *"I have no problem with mistakes. I have a problem with repeating mistakes."* (the project owner)
+
+## Roles: assigned per mission, not per identity
+
+| Seat | Duty |
+|---|---|
+| **Executor** | builds and delivers progressively |
+| **Independent reviewers (2)** | check the work against sources and acceptance criteria, in parallel |
+| **Strategic reviewer** | challenges goals, assumptions and plans |
+| **Domain validator** (e.g. accountant) | validates numbers; does not replace independent review |
+| **Owner** | decides and authorizes; never asked to verify |
+
+**Who sits where changes from mission to mission.** The only invariant: **executor ≠ reviewer**. The team that built PICO:
+
+- **Cacique**: the human owner;
+- **GARRA**: Claude Code;
+- **Codex**: OpenAI Codex;
+- **CaciqueIA**: ChatGPT.
+
+Any of the three agents may execute or review; typically GARRA or Codex executes, the other reviews, and CaciqueIA reviews strategy. The pattern is model-agnostic: Grok, Gemini or a local model can take any seat.
+
+Two independent reviewers are required for **external release**. Internal work never waits for review.
+
+## What's inside
+
+| Document | What it is |
+|---|---|
+| [`PROTOCOL.md`](PROTOCOL.md) | The protocol: workflow, release gate, reversibility levels, PICO states |
+| [`doctrine/PICO-KM-001.md`](doctrine/PICO-KM-001.md) | **Operational doctrine** (the *why*), by CaciqueIA, v1.1 |
+| [`manual/PICO-KM-002.md`](manual/PICO-KM-002.md) | **Bootstrap manual** (the *how*), by GARRA, v0.3: permission layers, legitimate controls, readiness test, lesson cycle, resource economy, progressive delivery |
+| [`checklists/`](checklists/) | 8 questions before any release · 12-item readiness test |
+| [`templates/`](templates/) | Mission header, partial delivery, live state file, session handoff, control card, release opinion and manifest, agent signature |
+| [`case-studies/`](case-studies/) | The five incidents that shaped PICO |
+| [`CHANGELOG.md`](CHANGELOG.md) | Version history |
+| [`NOTICE`](NOTICE) | Rights holder and attribution |
+| [`README.pt-BR.md`](README.pt-BR.md) | Portuguese summary |
+
+## Knowledge management: the SECI cycle
+
+PICO applies Nonaka and Takeuchi's knowledge-creation model (*The Knowledge-Creating Company*, 1995): lived experience (**socialization**) becomes one-line lessons and errata (**externalization**), then manuals and checklists (**combination**), then habit in every person and agent (**internalization**), whose criticism starts the next cycle. **A costly or recurring lesson becomes a regression test**, so it is paid for only once, across all projects.
 
 ## Status
 
-Version 1.4.2 (October 2026), applied in production web projects. Planned next: a single publish script with preflight, hash-bound authorization and postflight, plus negative tests (wrong destination, divergent artifact, missing backup, failing test, missing authorization), each of which must be refused.
+A **method in daily use** by one human and three AI agents across several projects: web portals, a Bible-study app, and legal and financial due diligence. Ratified 2026-12-04. What exists and what is still planned is listed in [PROTOCOL.md §9](PROTOCOL.md#9-implementation-status-what-exists-vs-what-is-planned). A public reference implementation is planned inside GAMBIARRA, a multi-model personal assistant to be built in the open.
 
 ## License
 
-Documentation licensed under [CC BY 4.0](LICENSE).
+Copyright © 2026 Anderson (GitHub [@andersonfdp-galo](https://github.com/andersonfdp-galo)), with contributions by GARRA, CaciqueIA and Codex.
+Documentation licensed under [CC BY 4.0](LICENSE). Suggested attribution: *"PICO, by Anderson (andersonfdp-galo) with GARRA, CaciqueIA and Codex, CC BY 4.0, https://github.com/andersonfdp-galo/pico-protocol"*.

@@ -1,12 +1,11 @@
 # Agent signature
 
-Every agent message ends with one line:
+Operational messages that carry a deliverable end with:
 
 ```
-PICO: n/a
-PICO: pending
-PICO: verified — <evidence: hash, URL, log>
-PICO: NO-GO — <reason>
+Signed: <agent> | Date | Mission | Nature | Status
+PICO: n/a | pending | verified — <evidence> | NO-GO — <reason>
 ```
 
-`verified` without evidence is invalid.
+- `verified` requires two independent reviewers and stated evidence; never use it to suggest a review that did not happen.
+- Plain conversation without a deliverable needs at most `PICO: n/a`. Use the footer where it informs, not as ritual.

@@ -1,26 +1,39 @@
 # PICO: Protocolo de Integridade e Continuidade Operacional
 
-**Protocolo testado em campo para publicar trabalho em produção com vários agentes de IA sem perder o que já foi aprovado.**
+**Arreio (harness) testado em campo para equipes de pessoas e agentes de IA: revisão cruzada sem burocracia, autonomia sem inutilidade e lições que nunca se pagam duas vezes.**
 
-O PICO nasceu de dois incidentes reais em que publicações feitas com agentes de IA apagaram ou regrediram trabalho aprovado. Ele define quem constrói, quem verifica, quem autoriza e qual evidência é exigida antes que algo chegue à produção.
+> **SEGURANÇA NÃO PODE PROVOCAR INAÇÃO. AUTONOMIA NÃO PODE RESULTAR EM INUTILIDADE.**
 
-> **"Não quero retrocesso quando trabalhamos para progredir."** (titular dos projetos)
->
-> **"O titular não é o inspetor da armadura."** Construtores e verificadores garantem que ela esteja íntegra antes de permitir a passagem.
+O PICO nasceu em outubro de 2026, depois de publicações feitas com IA apagarem trabalho aprovado. Em dezembro de 2026 incorporou uma lição mais dura, vinda de um trabalho profissional confidencial: os próprios guardrails dos agentes tinham se tornado a maior fonte de falha. Versão homologada pelo titular em 04/12/2026.
 
-## As três lições
-1. **Não regredir** o que já foi aprovado.
-2. **Não publicar** o que não está no pacote aprovado.
-3. **Não considerar removido** o que continua acessível no ar.
+## Cinco modos de falha
+**Inação**, **inoperância**, **ineficiência**, **inutilidade** e **descontinuidade**. Prontidão prova capacidade, não produtividade. A unidade de produtividade de uma IA é o **resultado útil, verificável, recuperável e entregue**.
 
-## Regras centrais
-1. **Bloqueado por padrão.** Ausência de evidência é NO-GO.
-2. **Ninguém se autocertifica.** Quem executa não se revisa.
-3. **O titular decide; não verifica.** Agentes e mecanismos conferem hash, diff e leitura de volta.
-4. **A autorização não compensa falha técnica.** Gate reprovado ou revisores divergentes = NO-GO.
-5. **O rigor acompanha a reversibilidade, não o tamanho da mudança** (níveis R1 a R3).
-6. **Ler de volta no destino real**, conferindo que o aprovado está no ar **e** que o removido não responde mais.
+## Princípios
+1. Não regredir.
+2. Não liberar o que não foi aprovado.
+3. Verificar o efeito no destino.
+4. Quem executa não se revisa.
+5. O titular decide, não inspeciona.
+6. Entregar progressivamente.
+7. NO-GO localizado não paralisa.
+8. Ninguém fica para trás.
+9. A contribuição vale pelos fundamentos, não pela autoria.
+10. Cooperar não é concordar.
 
-Detalhes em [`PROTOCOL.md`](PROTOCOL.md) (em inglês) e nos modelos da pasta `templates/`.
+> *"Não tenho problema com erros, tenho problema com repetir erros."* (o titular)
 
-Licença: CC BY 4.0.
+## Papéis
+Os papéis são atribuídos **por missão**, não por identidade: executor, dois revisores independentes, revisor estratégico, validador de domínio e titular. A única regra fixa é **executor ≠ revisor**. A equipe que construiu o PICO: **Cacique** (titular humano), **GARRA** (Claude Code), **Codex** e **CaciqueIA** (ChatGPT).
+
+**Produção é livre; publicação é controlada.** Um NO-GO bloqueia só o pacote afetado.
+
+## Documentos
+- `PROTOCOL.md`: o protocolo.
+- `doctrine/PICO-KM-001.md`: a doutrina, o *porquê* (CaciqueIA, v1.1).
+- `manual/PICO-KM-002.md`: o manual de bootstraps, o *como* (GARRA, v0.3).
+- `checklists/`, `templates/`, `case-studies/`.
+
+Os documentos completos estão em inglês. Os originais em português foram homologados em 04/12/2026.
+
+Copyright © 2026 Anderson (@andersonfdp-galo), com contribuições de GARRA, CaciqueIA e Codex. Licença: CC BY 4.0 (ver `LICENSE` e `NOTICE`).

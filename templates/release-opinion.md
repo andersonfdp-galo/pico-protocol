@@ -23,4 +23,6 @@
 - Destination: `<account / service / domain>`
 - Live version before release: `<id>`
 
-> If any check failed or reviewers disagree, the recommendation is NO-GO. The owner is never asked to accept the risk of a failed package.
+> If any check failed or reviewers disagree, the recommendation is NO-GO **for this package only**; other work continues. The owner is never asked to accept the risk of a failed package.
+>
+> Both reviews may run **in parallel**; neither waits for the other.

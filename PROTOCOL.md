@@ -1,77 +1,129 @@
-# PICO Protocol, v1.4.2
+# The PICO Protocol
 
-## 1. Scope
+Ratified 2026-12-04. It combines the release-integrity core (card v1.4.2, October 2026) with the PICO-KM annexes ([doctrine](doctrine/PICO-KM-001.md) and [bootstrap manual](manual/PICO-KM-002.md)).
 
-PICO applies to every action that can change what users see or what the system stores:
+**Precedence:**
+1. owner's rule;
+2. PICO-KM-001 (doctrine);
+3. PICO-KM-002 (manual);
+4. agent master file;
+5. domain playbook.
 
-- code and page deploys;
-- database migrations and data operations;
-- changes made through dashboards and consoles (DNS, analytics, search consoles, access control);
-- deletion, moving or overwriting of approved content.
+## 1. Mother rule
 
-It binds every participant equally: AI agents and humans.
+**SECURITY MUST NOT CAUSE INACTION. AUTONOMY MUST NOT RESULT IN USELESSNESS.**
 
-## 2. Principles
+Strong control exists only for what is **destructive, irreversible or external**. Everything else is free work.
 
-- **Blocked by default.** If evidence is missing, the answer is NO-GO.
-- **No silent loss.** Losing approved content, functionality or configuration requires explicit authorization and can never be a side effect of another change.
-- **Declarations are not evidence.** "Deployed", "saved" or "tests passed" from a tool or agent count only after independent read-back.
-- **Nobody self-certifies.**
+## 1-A. Production is free; publication is gated
 
-## 3. Reversibility levels
+PICO was born to prevent regressions. It must never prevent progress.
 
-| Level | Examples | Why | Requirement |
-|---|---|---|---|
-| **R1**: reversible in minutes | Worker/server code, HTML, CSS, pages | Platform keeps previous versions and supports rollback | Automated gates + owner OK bound to the hash |
-| **R2**: reversible with loss | Database contents | Point-in-time restore **overwrites everything**, including legitimate data written after the snapshot | Export before; test migration on a copy; reconciliation plan |
-| **R3**: hard or impossible to reverse | DNS, secrets, access policies, bot protection, e-mail recipients, content that exists on a single machine | No undo button | Forbidden to agents; owner only, logged |
+| Stage | Regime |
+|---|---|
+| Research, production, experiments, tests, alternatives | **Free and parallel.** No authorization, no queue |
+| Review | **Independent and parallel.** Reviewers work on candidates as they appear; nobody waits for a whole batch |
+| Promotion inside the team | Acceptance criteria of the mission |
+| Publication / external release, irreversible acts | **Gated:** two reviews + the owner's authorization |
 
-A code rollback does **not** roll back data or bindings, so R2 needs its own backup.
+- **Block only the affected component.** A NO-GO holds one package; every independent front keeps moving.
+- **Synchronize only on real dependencies**, never because the harness was drawn in series.
+- **Audit the harness itself.** Time spent waiting for approvals or for another agent, unnecessary blocks, and failure propagation are defects to remove, including in PICO.
 
-A one-character HTML fix is R1 and clears automated gates in minutes. A two-line database migration is R2 and goes through the full rite. Rigor follows reversibility, not size.
+## 2. What the harness does: seven dimensions
 
-## 4. Roles
+| Dimension | Purpose |
+|---|---|
+| Operational | Turn decisions into work actually delivered |
+| Epistemic | Separate facts, hypotheses, interpretations and conclusions (evidence grades F1–F5) |
+| Critical | Let any member question anyone's work, with grounds |
+| Educational | Turn explicit knowledge into individual and collective competence |
+| Cooperative | Offset each member's limits with the others' strengths |
+| Institutional | Make knowledge survive the change of people, agents and tools |
+| Evolutionary | Carry lessons into the method of the next missions |
 
-- **Executor:** builds the change and produces the package. Never reviews their own work.
-- **Independent reviewers (two):** verify the package against the approved scope, hashes and inventory.
-- **Owner:** decides and authorizes. Does not check hashes, read code or inspect preflight, in-flight or postflight results. No agent asks the owner to.
-- **Mechanism:** scripts and platform checks. Binding the owner's OK to the hash is the agents' and the mechanism's responsibility.
+## 3. Workflow
 
-The owner's moment comes **after** publication: approving the result or auditing published content from a commercial, editorial or strategic angle. That audit never replaces the postflight.
+**READ → SNAPSHOT → DIFF → ADJUST → TEST → REPORT → SIGN**
 
-## 5. Credential segregation
+1. **Read** the full current state (live document, published version, latest decisions).
+2. **Snapshot**: keep a verified, hashed copy of the current state before touching it.
+3. **Diff**: identify exactly what changes.
+4. **Adjust**: a minimal, surgical change in a derived file. **Originals are never altered.**
+5. **Test**: the author's technical checks (totals, counts, integrity, sensitive terms).
+6. **Report**: what was done, evidence, failures, limits. Never claim execution or verification without proof.
+7. **Sign** with the PICO state (§7).
 
-Any checklist can be bypassed while the developing agent holds production credentials. Therefore:
+A document the owner edited is never regenerated from scratch; changes are applied on top of the edited version. **A backup counts only after a restore test**; cloud sync is not proof of backup.
 
-- the developing agent works **without** production deploy credentials;
-- publishing uses a least-privilege token stored outside agents' reach (e.g. the OS keychain), triggered only by a command that runs the full preflight first;
-- the human who authorizes is the one who releases.
+## 4. Autonomy
 
-## 6. Backups
+An authorized mission includes the ordinary, proportionate and reversible technical acts it needs, without asking again at each step:
 
-- At least one verified copy of the current state **outside the local disk** (3-2-1 minimum: private remote repository at every release, database export stored off-volume).
-- A backup counts only after a restore test in an isolated environment.
+- reading the corpus;
+- searching public sources;
+- writing derived files in the work area;
+- running scripts;
+- installing dependencies in the work area;
+- updating the live state file.
 
-## 7. Release flow
+**Specific authorization is still required for:**
+- external sharing or publishing;
+- deletions;
+- irreversible changes;
+- scope expansion;
+- legal or business decisions.
 
-1. **Preflight:** answer the [8 questions](checklists/pre-publish-8-questions.md). Any "no" or "don't know" means NO-GO.
-2. **Clean package:** built from a clean export of the approved commit, never from the working folder.
-3. **Inventory:** path, size and hash of each file must match the commit. Extra, missing or different files mean NO-GO.
-4. **Diff against production:** only authorized changes; nothing approved disappears. For editorial changes, include an automated link comparison by destination, surface and position, plus a real-click test of navigation.
-5. **Two independent reviews**, then the [Release Opinion](templates/release-opinion.md) to the owner.
-6. **Owner authorizes this hash and this destination** ([manifest](templates/release-manifest.md)). If the live version changed since approval, the approval is void.
-7. **Publish.**
-8. **Postflight read-back** from the real destination, done by two independent verifiers: approved content present, removed content gone, hashes match.
+Ordinary difficulties (large file, truncated output, unavailable tool) are solved by the executor, not by stopping. Declared autonomy is not real autonomy: see the [three permission layers](manual/PICO-KM-002.md#2-the-three-permission-layers).
 
-## 8. Dashboard actions
+## 5. Reversibility levels
 
-Each dashboard action is logged: who asked, what changed, how to undo it. R3 dashboard actions stay with the owner.
+| Level | Examples | Requirement |
+|---|---|---|
+| **R1**: reversible in minutes | code, pages, derived documents | Automated checks + owner OK bound to the hash (for release) |
+| **R2**: reversible with loss | database contents (a restore overwrites newer data) | Export before; test on a copy; reconciliation plan |
+| **R3**: hard or impossible to undo | DNS, secrets, access policies, outgoing e-mail, content that exists on one machine only | Agents may **prepare** and test freely; **authorization** is the owner's; **execution** after authorization may be done by an agent or by the owner, and is logged |
 
-## 9. Agent signature
+Rigor follows reversibility, not size: a one-character fix is R1, a two-line migration is R2.
 
-Every agent message ends with a `PICO:` status: `n/a` · `pending` · `verified — [evidence]` · `NO-GO — [reason]`. See [template](templates/agent-signature.md).
+## 6. Release gate (external circulation only)
 
-## 10. Version history
+Releasing means sending outside the team (counterparty, board, public, production).
 
-- v1.0 (2026-10-09): adopted after the regression incident; six refinements (credential segregation, reversibility levels, off-disk backup, hash-bound authorization, dashboard actions, read-back over declarations).
-- v1.3–v1.4.2 (2026-10-11): owner decides but does not verify; Release Opinion; editorial navigation gates; agent signature.
+- **Two independent reviewers**, neither of them the author.
+- Diverging reviewers, missing evidence, or a package changed after review all mean **NO-GO**.
+- Both reviews run **in parallel**; neither waits for the other.
+- The owner intervenes at **two distinct moments**:
+  1. **Before release: authorization.** On the basis of a plain-language [Release Opinion](templates/release-opinion.md), the owner authorizes **this** package for **this** destination ([manifest](templates/release-manifest.md)). This is a decision, not an inspection: hashes, diffs and tests have already been checked by the reviewers and the mechanism.
+  2. **After release: evaluation.** The owner approves or audits the published result from a commercial, editorial or strategic angle. This evaluation never replaces the technical postflight read-back, which agents perform.
+- Authorization never compensates for a technical failure; the owner is never asked to "accept the risk".
+- **Human sovereignty without micromanagement:** the owner authorizes releases and irreversible acts once per package or scope, and is never asked to approve routine work.
+- Before releasing, answer the [8 questions](checklists/pre-release-8-questions.md).
+
+## 7. PICO states (mandatory footer of every operational message)
+
+- `PICO: n/a`: no deliverable involved.
+- `PICO: pending`: delivered, awaiting independent review.
+- `PICO: verified — [evidence]`: reviewed by two independent reviewers, evidence given.
+- `PICO: NO-GO — [reason]`: rejected or blocked.
+
+Never use "verified" to suggest a review that did not happen. Sign only work actually done by the signer.
+
+## 8. Credentials and backups
+
+- The developing agent works without production deploy credentials.
+- Publishing uses a least-privilege token kept out of agents' reach and is triggered only after preflight.
+- At least one verified copy of the current state lives off the local disk.
+- **The agent does not alter, on its own, the controls that watch its own actions.** It prepares and tests; the owner applies. This is the only brake the agent keeps, and it blocks no work.
+
+## 9. Implementation status (what exists vs. what is planned)
+
+| Element | Status |
+|---|---|
+| Roles, cross-review, PICO states, 8 questions, reversibility levels | **In use** since Oct 2026 |
+| Doctrine KM-001 and manual KM-002 (permission layers, four control classes, readiness test, progressive delivery) | **In use** since Dec 2026, ratified 2026-12-04 |
+| Readiness test as scripts | **Exists** per project (project-specific, not published) |
+| Single publish script with preflight, hash-bound authorization and postflight; negative tests (wrong destination, divergent artifact, missing backup, failing test, no authorization) | **Planned**, not implemented |
+| Public reference implementation | **Planned** in [GAMBIARRA](https://github.com/andersonfdp-galo/gambiarra) |
+
+PICO today is a **method practiced by people and agents**, backed by per-project scripts. It is not yet a packaged tool.
