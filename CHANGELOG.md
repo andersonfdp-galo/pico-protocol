@@ -10,7 +10,7 @@
 - **CIA-V2-02:** a lesson becomes a test only when the benefit is demonstrable (D-KM-09).
 - **CIA-V2-03:** no active links to repositories that do not exist yet.
 
-**Approval of this adaptation:** pending (to be recorded as `approved <date>, commit <sha>`).
+**Approval of this adaptation:** approved by the owner on 2026-12-05 for publication, content commit `65b5830` (this changelog line is the only change after it).
 
 ## 2026-12-04: PICO-KM sources ratified (Portuguese)
 - **Mother rule, both halves:** *security must not cause inaction; autonomy must not result in uselessness.*
