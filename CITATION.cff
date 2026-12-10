@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+type: software
+title: "PICO: Operational Integrity and Continuity Protocol"
+abstract: "A field-tested harness for teams of humans and AI agents: cross-review without bureaucracy, autonomy without uselessness, lessons that are never paid for twice."
+authors:
+  - given-names: Anderson
+    family-names: Fagundes de Paula
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0000-0002-7217-9148"
+repository-code: "https://github.com/andersonfdp-galo/pico-protocol"
+url: "https://github.com/andersonfdp-galo/pico-protocol"
+keywords:
+  - human-AI teams
+  - AI agents
+  - independent verification
+  - knowledge management
+  - operational continuity
+license: CC-BY-4.0
