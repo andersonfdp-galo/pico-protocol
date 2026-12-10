@@ -141,6 +141,6 @@ Never use "verified" to suggest a review that did not happen. Sign only work act
 | Doctrine KM-001 and manual KM-002 (permission layers, four control classes, readiness test, progressive delivery) | **In use** since Dec 2026 (Portuguese sources ratified 2026-12-04) |
 | Readiness test as scripts | **Exists** per project (project-specific, not published) |
 | Single publish script with preflight, hash-bound authorization and postflight; negative tests (wrong destination, divergent artifact, missing backup, failing test, no authorization) | **Planned**, not implemented |
-| Public reference implementation | **Planned** in GAMBIARRA (in design; no public repository yet) |
+| Public reference implementation | **Planned.** PICO is the working method of [GALO GAMBIARRA](https://github.com/andersonfdp-galo/galo-gambiarra) (public since 2026-12-07), but no packaged implementation exists yet. First experiment applying PICO: [pico-instruction](https://github.com/andersonfdp-galo/galo-gambiarra/tree/main/experiments/pico-instruction) (2026-12-09, small pilot, mixed result) |
 
 PICO today is a **method practiced by people and agents**, backed by per-project scripts. It is not yet a packaged tool.

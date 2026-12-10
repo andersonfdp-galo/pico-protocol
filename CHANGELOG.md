@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09: status errata (no doctrine change)
+- The README said this adaptation's approval was pending; it was approved on 2026-12-05 (entry below). README.pt-BR said the same and is fixed.
+- GAMBIARRA was described as "in design, not yet public". [GALO GAMBIARRA](https://github.com/andersonfdp-galo/galo-gambiarra) has been public since 2026-12-07; README, README.pt-BR and PROTOCOL §9 now say so, and the packaged reference implementation is still marked planned.
+- Status now points to the first public experiment applying PICO ([pico-instruction](https://github.com/andersonfdp-galo/galo-gambiarra/tree/main/experiments/pico-instruction)), with its unfavourable result. Found by CaciqueIA's audit of the public repositories.
+
 ## 2026-12-05: council review round 2 (Codex A01–A05, CaciqueIA CIA-V2-01..03)
 - **A01:** the ratification of the Portuguese sources (2026-12-04) is kept apart from this English adaptation, whose approval is pending and will be recorded here with date and commit.
 - **A02:** the F1–F5 evidence scale is restored to its original meaning (document, public/third-party, inference, legal hypothesis, gap) and defined in `PROTOCOL.md §2-A`.

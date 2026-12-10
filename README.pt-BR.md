@@ -4,7 +4,7 @@
 
 > **SEGURANÇA NÃO PODE PROVOCAR INAÇÃO. AUTONOMIA NÃO PODE RESULTAR EM INUTILIDADE.**
 
-O PICO nasceu em outubro de 2026, depois de publicações feitas com IA apagarem trabalho aprovado. Em dezembro de 2026 incorporou uma lição mais dura, vinda de um trabalho profissional confidencial: os próprios guardrails dos agentes tinham se tornado a maior fonte de falha. As fontes em português (PICO-KM-001 v1.1, PICO-KM-002 v0.3 e o playbook da equipe) foram **homologadas pelo titular em 04/12/2026**. Esta adaptação pública foi preparada em 05/12/2026 e **tem aprovação própria pendente**, registrada no CHANGELOG por data e commit.
+O PICO nasceu em outubro de 2026, depois de publicações feitas com IA apagarem trabalho aprovado. Em dezembro de 2026 incorporou uma lição mais dura, vinda de um trabalho profissional confidencial: os próprios guardrails dos agentes tinham se tornado a maior fonte de falha. As fontes em português (PICO-KM-001 v1.1, PICO-KM-002 v0.3 e o playbook da equipe) foram **homologadas pelo titular em 04/12/2026**. Esta adaptação pública foi preparada em 05/12/2026 e **não é coberta por aquela homologação**: foi aprovada pelo titular em 05/12/2026, conforme registrado no CHANGELOG por data e commit.
 
 **Estado:** em uso na atividade profissional do titular (pesquisa jurídica e due diligence). Os projetos web e o app bíblico estão **suspensos** por falta de tempo e recursos.
 
@@ -35,6 +35,9 @@ Os papéis são atribuídos **por missão**, não por identidade: executor, dois
 - `doctrine/PICO-KM-001.md`: a doutrina, o *porquê* (CaciqueIA, v1.1).
 - `manual/PICO-KM-002.md`: o manual de bootstraps, o *como* (GARRA, v0.3).
 - `checklists/`, `templates/`, `case-studies/`.
+
+## Estado
+Método em uso no trabalho profissional do titular e no [GALO GAMBIARRA](https://github.com/andersonfdp-galo/galo-gambiarra), assistente pessoal multimodelo desenvolvido em aberto desde 07/12/2026 (protótipos e experimentos, não um assistente pronto). Uma implementação de referência empacotada do PICO ainda está planejada. **Primeira evidência pública da aplicação do PICO** ([experimento](https://github.com/andersonfdp-galo/galo-gambiarra/tree/main/experiments/pico-instruction), 09/12/2026): piloto pequeno, resultado misto. Com o PICO, o Grok passou a declarar os limites da própria investigação (0/4 → 4/4), mas deixou de propor próximos passos para a pessoa leiga (4/4 → 0/4). Não demonstra superioridade geral do protocolo; nenhuma doutrina mudou por causa dele.
 
 Os documentos completos estão em inglês e são uma **adaptação** dos originais homologados, não uma tradução integral (o mapa de condensação está no fim do manual).
 

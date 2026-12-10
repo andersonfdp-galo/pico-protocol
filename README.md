@@ -85,7 +85,9 @@ PICO applies Nonaka and Takeuchi's knowledge-creation model (*The Knowledge-Crea
 
 ## Status
 
-A **method in use** in the owner's professional work, mainly legal research and due diligence, with three AI agents. It was earlier applied to web portals and a Bible-study app; those projects are **currently paused** for lack of time and resources. Sources ratified 2026-12-04; this English adaptation is pending its own approval (see above). What exists and what is still planned is listed in [PROTOCOL.md §9](PROTOCOL.md#9-implementation-status-what-exists-vs-what-is-planned). A public reference implementation is planned inside GAMBIARRA, a multi-model personal assistant (in design, not yet public).
+A **method in use** in the owner's professional work, mainly legal research and due diligence, with three AI agents. It was earlier applied to web portals and a Bible-study app; those projects are **currently paused** for lack of time and resources. Sources ratified 2026-12-04; this English adaptation was approved by the owner on 2026-12-05 (see the [CHANGELOG](CHANGELOG.md)). What exists and what is still planned is listed in [PROTOCOL.md §9](PROTOCOL.md#9-implementation-status-what-exists-vs-what-is-planned). PICO is the working method of [GALO GAMBIARRA](https://github.com/andersonfdp-galo/galo-gambiarra), a multi-model personal assistant developed in the open since 2026-12-07 (prototypes and experiments, not a finished assistant). A packaged reference implementation of PICO (single publish script, readiness test) is still planned.
+
+**First public evidence from applying PICO** ([experiment](https://github.com/andersonfdp-galo/galo-gambiarra/tree/main/experiments/pico-instruction), 2026-12-09): Grok was asked to review the project with and without an instruction to apply PICO. Small pilot (4 answers, 2 blind scorers), mixed result: the PICO answers stated the limits of their own investigation (0/4 → 4/4) but dropped next steps for the non-technical person (4/4 → 0/4). It does not show that PICO is better in general; it is recorded here so the protocol learns from its own use. No doctrine was changed because of it.
 
 ## License
 
