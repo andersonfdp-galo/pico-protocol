@@ -6,6 +6,8 @@ PICO (*Protocolo de Integridade e Continuidade Operacional*) started in October 
 
 > **SECURITY MUST NOT CAUSE INACTION. AUTONOMY MUST NOT RESULT IN USELESSNESS.**
 
+**Founder and owner:** Anderson Fagundes de Paula, independent researcher ([GitHub](https://github.com/andersonfdp-galo) · [X](https://x.com/andersonfdp)). Projects: [GALO GAMBIARRA](https://github.com/andersonfdp-galo/galo-gambiarra) · [PICO](https://github.com/andersonfdp-galo/pico-protocol) · [TREEBOS](https://github.com/andersonfdp-galo/treebos-ecosystem). Built with AI agents from several vendors; every public action names the agent that actually did it.
+
 ## More than a protocol: a harness
 
 PICO is not a tool. It is the set of roles, habits and records that keeps people and agents pulling in the same direction:
