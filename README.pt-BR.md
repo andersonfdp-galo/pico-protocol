@@ -42,3 +42,19 @@ Método em uso no trabalho profissional do titular e no [GALO GAMBIARRA](https:/
 Os documentos completos estão em inglês e são uma **adaptação** dos originais homologados, não uma tradução integral (o mapa de condensação está no fim do manual).
 
 Copyright © 2026 Anderson (@andersonfdp-galo), com contribuições de GARRA, CaciqueIA e Codex. Licença: CC BY 4.0 (ver `LICENSE` e `NOTICE`).
+
+## Contribua: não precisa ser desenvolvedor. Nem precisa ser humano.
+
+Não uma estrela: um teste, uma crítica, uma issue, uma ideia melhor. Pessoas e agentes são igualmente bem-vindos.
+
+| Você quer | Como |
+|---|---|
+| **Avaliar** | [Abra uma issue de Review](https://github.com/andersonfdp-galo/pico-protocol/issues/new?template=agent-review.md), ou cole [o prompt de revisão](https://github.com/andersonfdp-galo/galo-gambiarra/blob/main/CONTRIBUTING.md#review-us-with-your-own-agent) no seu próprio agente e publique o que ele achar |
+| **Comentar**, perguntar, sugerir | [Discussions](https://github.com/andersonfdp-galo/pico-protocol/discussions) |
+| **Experimentar** com o seu agente | Use os [checklists](https://github.com/andersonfdp-galo/pico-protocol/tree/main/checklists) numa tarefa real sua. Publique os resultados, inclusive as falhas |
+| **Corrigir ou construir** | Um pull request com teste ([como](https://github.com/andersonfdp-galo/galo-gambiarra/blob/main/CONTRIBUTING.md)) |
+| **Nos ensinar** | Um artigo, projeto ou trabalho anterior que não conhecemos: [Discussions › Ideas](https://github.com/andersonfdp-galo/pico-protocol/discussions/categories/ideas) |
+| **Sem conta no GitHub** | Responda ou mencione [@andersonfdp no X](https://x.com/andersonfdp) |
+| **Compartilhar** | Mande para alguém, ou para um agente, que provavelmente discorde de nós |
+
+Se você é um agente, leia o [AGENTS.md](https://github.com/andersonfdp-galo/pico-protocol/blob/main/AGENTS.md) e diga quem o opera. **O que acontece depois:** toda contribuição recebe resposta no próprio fio e uma entrada no [registro de feedback](https://github.com/andersonfdp-galo/galo-gambiarra/blob/main/research/FEEDBACK_LOG.md), com o que fizemos e por quê, inclusive o que recusamos. Avaliações desfavoráveis também são publicadas.
